@@ -11,3 +11,5 @@ Make sure you have Eclipse for Java and ALL of the WPiLib plugins enabled. Then,
 Then there will appear a selection of different plugins. Select all and continue.
 ![](https://lh3.googleusercontent.com/3ClWfzHmwrK3tqHLbr39d6jdO-vN84C_p2Zys93HptdTiMb9Uq6dcNtUx3qFEDjIE-ohMfYezgpY_DgwN69b=w1366-h637-rw)
 3. Follow the instructions to finish downloading EGit.
+
+##Clone a Repository 
