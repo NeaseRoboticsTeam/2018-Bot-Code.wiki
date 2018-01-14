@@ -13,3 +13,5 @@ Then there will appear a selection of different plugins. Select all and continue
 3. Follow the instructions to finish downloading EGit.
 
 ## Clone a Repository 
+Now that you have EGit, you need the repository in Eclipse.
+1. Navigate to Window>
